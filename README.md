@@ -195,6 +195,7 @@ O curso Python do 0 ao Hacking é uma jornada completa para aqueles que desejam 
 
  Analisador de tráfego de rede.
 - [picoCTF](https://picoctf.com/) - Programa educativo gratuito em segurança computacional.
+- [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) - Pentester autônomo de código aberto (GPL-3.0) movido a IA; host MCP que orquestra ferramentas.
 - [SQLMap](http://sqlmap.org/) - Ferramenta de teste para injeção de SQL.
 - [Beef-Project](https://beefproject.com/) - Framework de exploração de vulnerabilidades em navegadores web.
 - [Capture The Flag - CTF](https://capturetheflag.com.br/) - Desafios de hacking próximos aos reais.
